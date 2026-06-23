@@ -1,0 +1,6 @@
+{
+  "name": "US Capitals Pop Quiz Dashboard",
+  "description": "An interactive geography quiz platform with randomized unique exam forms, real-time student progress tracking for teachers, grading dashboards, and a Python quiz bundle generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
